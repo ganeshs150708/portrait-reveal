@@ -1,0 +1,7 @@
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;background:#04060d}
+body{margin:0;background:#04060d;color:#f4f6ff;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.demo{min-height:100svh;display:grid;place-content:center;text-align:center;padding:24px;gap:10px}
+.demo h1{font:800 clamp(2rem,6vw,3.6rem)/1.05 'Bricolage Grotesque',sans-serif;margin:0}
+.demo p{margin:0;color:#8892b0}
+.demo--next{background:#060914}
