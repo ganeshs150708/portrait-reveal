@@ -89,7 +89,7 @@
   align-self: center;
 }
 .lr__scene {
-  width: min(94vw, 980px);
+  width: min(94vw, 980px, calc((100svh - 240px) * 1.05));
   transform-style: preserve-3d;
   will-change: transform;
 }
@@ -337,3 +337,4 @@
 @media (prefers-reduced-motion: reduce) {
   .lr__stars, .lr__sparks, .laptop__sheen, .code__caret { animation: none; }
 }
+
